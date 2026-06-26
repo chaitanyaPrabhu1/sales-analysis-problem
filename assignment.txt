@@ -1,0 +1,27 @@
+PART 1: Data analysis
+
+I run a branded-clothing store in a mall in Bangalore. I've been running it for 81 months.
+One of my sales staff, sp12, just resigned. Do I need to replace her? After I ramped-up the store I've generally tried to keep 7 sales staff.
+Whenever someone resigns, I use the 1-month notice period to add another person, which is why some months have staffing of 8. Should I continue this pattern?
+Can you please analyze this data that has sales by salesperson by month, so that you can help me decide what to do?
+
+I try to maximize my expected gross margin that I'll earn in the next 6 months,
+that I calculate as 50% of Sales minus Salary (3/person/month) minus commission (5% of the Sales amount).
+
+Show step-by-step logic to back up your recommendation.
+If you have questions, please use your knowledge of shopping for clothes to make reasonable assumptions and list those assumptions in your response to me.
+If you think my rules-of-thumb are sub-optimal, please provide better ones.
+
+
+PART 2: Python
+
+Build a script to read any future csv formatted with these same columns,
+analyze it, and provide your recommended answer.
+With this script (a) I can upload data every month to get your recommendations and
+(b) other shop-owners can also use it to get recommendations for their shop.
+
+
+1. Your recommendation and step-by-step logic to back up your recommendation.
+2. Your python script with instructions on how to run the script and what the script does.
+
+
