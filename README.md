@@ -10,7 +10,7 @@ for **any** shop whose data has the same columns.
 
 ---
 
-## 1. What the script does
+## 1. What the script does?
 
 Given a CSV like `RevI-Test.csv`:
 
